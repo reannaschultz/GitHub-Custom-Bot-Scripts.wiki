@@ -8,3 +8,6 @@
 7. Grant it "Moderate Members" permissions.
 8. Copy the generated link and paste it into your browser to invite the bot.
 9. Visit the Timeout Bot code folder and adjust commands/messages to suite your server. 
+
+
+_To host your bot 24/7 you can use replit or other hosting service_
